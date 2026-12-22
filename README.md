@@ -61,7 +61,7 @@ footer h2{font-size:clamp(2rem,7vw,3.4rem)}
   <div class="hero-inner">
     <div class="heart">♡</div>
     <div class="eyebrow">A little world made for you</div>
-    <h1>Happy 8 Months,<br><span class="script">My Saeee</span></h1>
+    <h1>Happy 8 Months,<br><span class="script">My bacheee</span></h1>
     <p>Eight months of memories, little moments, laughter, learning, and a love that means so much to me.</p>
     <button class="primary" onclick="document.querySelector('#letter').scrollIntoView({behavior:'smooth'})">Open your surprise ↓</button>
   </div>
@@ -72,7 +72,7 @@ footer h2{font-size:clamp(2rem,7vw,3.4rem)}
   <div class="section-tag">A note from my heart</div>
   <h2>To my favourite person</h2>
   <div class="letter">
-   My Saeee,<br><br>
+   My bachaa ,<br><br>
    Happy 8 months, my Cupcake. These eight months have become a collection of moments I will always hold close. Thank you for the smiles, the conversations, the silly little things, and all the memories that are ours.<br><br>
    I know every day cannot be perfect, but what matters to me is the care, patience, honesty, and effort we keep choosing. You are special to me in ways that are difficult to fit into words. I hope we keep growing, understanding each other, and making beautiful memories together.<br><br>
    Here's to our story, one day and one little moment at a time.
@@ -159,8 +159,8 @@ footer h2{font-size:clamp(2rem,7vw,3.4rem)}
 <footer>
  <div class="heart">♡</div>
  <h2>Forever isn't long enough<br><span class="script">with you, my Cupcake.</span></h2>
- <p>Happy 8 Months to Us, My Saeee. You're my favourite chapter, and I want a lifetime of chapters with you. ❤️</p>
- <p class="small">Made with love, just for Saeee · 8 months</p>
+ <p>Happy 8 Months to Us, My bachaa. You're my favourite chapter, and I want a lifetime of chapters with you. ❤️</p>
+ <p class="small">Made with love, just for cupcake· 8 months</p>
 </footer>
 <script>
 function addPhoto(input){
