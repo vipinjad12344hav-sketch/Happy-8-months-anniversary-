@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#fff0f5">
-<title>8 Months with Saeee 💗</title>
+<title>8 Months with bachaa 💗</title>
 <style>
 :root{--pink:#f6a9c5;--deep:#b94e78;--ink:#63394d;--cream:#fff8fb}
 *{box-sizing:border-box}
